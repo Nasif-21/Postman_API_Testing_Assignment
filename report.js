@@ -3,7 +3,7 @@ require('dotenv').config();
  
 newman.run({
     collection:`https://api.postman.com/collections/26591347-ca438abf-4f6d-495a-bc2f-8b4476ae9712?access_key=${process.env.PMAT_KEY}`,
-    //collection:require('./collection/dmoney.json'),
+    //collection:require('./collection/API Assignment.postman_collection.json'),
     reporters: 'htmlextra',
     iterationCount: 1,
     reporter: {
