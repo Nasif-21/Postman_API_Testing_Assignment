@@ -20,12 +20,12 @@
 * A ``report.html`` files is there
 * Run this on live server
 
-## Run Postman API
-* Run the API Documentation link
-* 
+## How to run Test Case files:
+* Open the Postman app in your computer
+* In ``workspace`` section, you will find a button called ``Import``
+* Paste the URL
 
-
-
+## Lists of API Documents, Test Case File, Bug Report and Newman report screenshot
 #### API Documentation: https://documenter.getpostman.com/view/26591347/2sB3HevPqi
 #### Test Case File: https://myself-6259.postman.co/workspace/My-Workspace~90d3b294-ba7a-4172-8583-332daa8e2742/collection/26591347-ca438abf-4f6d-495a-bc2f-8b4476ae9712?action=share&creator=26591347
 #### Bug Report: https://docs.google.com/spreadsheets/d/1IsBGNl1rWRCwTd_nhHMFe7H-L2JAJonjeCI5ujoFWto/edit?usp=sharing 
