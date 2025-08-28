@@ -15,10 +15,14 @@
 + To run, write this command ```npm start```
 
 
-### How to run Newman
+## How to run Newman
 * Go to the Reports
 * A ``report.html`` files is there
 * Run this on live server
+
+## Run Postman API
+* Run the API Documentation link
+* 
 
 
 
