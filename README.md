@@ -9,9 +9,16 @@
 * htmlextra report
 
 ## How to run this project
-+ Clone this repo: ```git clone https:/``` 
++ Clone this repo: ```git clone https://github.com/Nasif-21/Postman_API_Testing_Assignment.git```
++ ```npm i```
++ Create a `env` file and copy from env.template and set your own PMAT key
++ To run, write this command ```npm start```
 
 
+### How to run Newman
+* Go to the Reports
+* A ``report.html`` files is there
+* Run this on live server
 
 
 
